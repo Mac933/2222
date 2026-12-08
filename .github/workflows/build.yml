@@ -24,5 +24,3 @@ jobs:
         with:
           name: NeonWidget-APK
           path: NeonWidget/app/build/outputs/apk/debug/app-debug.apk
- 
-Ответ Claude завершен
